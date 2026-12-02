@@ -1,0 +1,25 @@
+{
+  "demoOnly": true,
+  "records": [
+    {
+      "orderId": "RET-DEMO-101",
+      "productId": "84213",
+      "productName": "Patagonia Men's Nano Puff Jacket",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": true
+    },
+    {
+      "orderId": "RET-DEMO-102",
+      "productId": "84213",
+      "productName": "Patagonia Men's Nano Puff Jacket",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 20,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": true
+    }
+  ]
+}
