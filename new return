@@ -1,0 +1,101 @@
+{
+  "demoOnly": true,
+  "records": [
+    {
+      "orderId": "RET-TEST-001",
+      "productId": "SKU-1001",
+      "productName": "Demo Wireless Speaker",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": true,
+      "expectedOutcome": "eligible_to_request",
+      "tests": "Standard return within the 14-day window"
+    },
+    {
+      "orderId": "RET-TEST-002",
+      "productId": "SKU-1002",
+      "productName": "Demo Desk Lamp",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 14,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": true,
+      "expectedOutcome": "eligible_to_request",
+      "tests": "Return on the 14th day; the policy allows requests within 14 calendar days"
+    },
+    {
+      "orderId": "RET-TEST-003",
+      "productId": "SKU-1001",
+      "productName": "Demo Wireless Speaker",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 15,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": true,
+      "expectedOutcome": "outside_return_window",
+      "tests": "Return requested after the 14-day window"
+    },
+    {
+      "orderId": "RET-TEST-004",
+      "productId": "SKU-1001",
+      "productName": "Demo Wireless Speaker",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "used",
+      "originalPackaging": true,
+      "proofOfPurchase": true,
+      "expectedOutcome": "not_eligible_product_must_be_unused",
+      "tests": "Product is used"
+    },
+    {
+      "orderId": "RET-TEST-005",
+      "productId": "SKU-1002",
+      "productName": "Demo Desk Lamp",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "unused",
+      "originalPackaging": false,
+      "proofOfPurchase": true,
+      "expectedOutcome": "not_eligible_original_packaging_required",
+      "tests": "Original packaging is missing"
+    },
+    {
+      "orderId": "RET-TEST-006",
+      "productId": "SKU-1001",
+      "productName": "Demo Wireless Speaker",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "unused",
+      "originalPackaging": true,
+      "proofOfPurchase": false,
+      "expectedOutcome": "cannot_start_return_without_proof",
+      "tests": "Proof of purchase is missing"
+    },
+    {
+      "orderId": "RET-TEST-007",
+      "productId": "GIFT-001",
+      "productName": "Demo Digital Gift Card",
+      "itemType": "digital_gift_card",
+      "daysSinceDelivery": 3,
+      "condition": "unused",
+      "originalPackaging": false,
+      "proofOfPurchase": true,
+      "expectedOutcome": "not_returnable_digital_gift_card",
+      "tests": "Digital gift card exception"
+    },
+    {
+      "orderId": "RET-TEST-008",
+      "productId": "SKU-1002",
+      "productName": "Demo Desk Lamp",
+      "itemType": "physical_product",
+      "daysSinceDelivery": 5,
+      "condition": "used",
+      "originalPackaging": false,
+      "proofOfPurchase": false,
+      "expectedOutcome": "multiple_requirements_not_met",
+      "tests": "Several return requirements are missing"
+    }
+  ]
+}
